@@ -94,9 +94,10 @@ export default function About() {
                     key={index}
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
+                    whileHover={{ y: -6, scale: 1.02 }}
                     viewport={{ once: true }}
-                    transition={{ duration: 0.5, delay: index * 0.1 }}
-                    className="p-5 glass-card-light dark:glass-card-dark rounded-2xl flex flex-col gap-3 group transition-all duration-300 hover:scale-[1.02] hover:shadow-xl hover:shadow-orange-500/5"
+                    transition={{ duration: 0.4, ease: 'easeOut' }}
+                    className="p-5 glass-card-light dark:glass-card-dark rounded-2xl flex flex-col gap-3 group transition-all duration-300 hover:shadow-xl hover:shadow-orange-500/5 cursor-pointer"
                   >
                     <div className="w-10 h-10 rounded-xl bg-orange-500/10 flex items-center justify-center text-[#F59E0B] transition-transform duration-300 group-hover:scale-110">
                       <Icon size={20} />

@@ -64,9 +64,10 @@ export default function WhyChooseUs() {
                 key={index}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
+                whileHover={{ y: -8, scale: 1.02 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="glass-card-light dark:glass-card-dark p-8 rounded-3xl shadow-xl group hover:shadow-2xl hover:border-[#F59E0B]/50 transition-all duration-300 flex flex-col gap-6 hover:scale-[1.02]"
+                transition={{ duration: 0.5, delay: index * 0.08 }}
+                className="glass-card-light dark:glass-card-dark p-8 rounded-3xl shadow-xl group hover:shadow-2xl hover:border-[#F59E0B]/50 transition-all duration-300 flex flex-col gap-6 cursor-pointer"
               >
                 {/* Icon Circle Container */}
                 <div className="w-14 h-14 rounded-2xl bg-orange-500/10 dark:bg-orange-500/5 text-[#F59E0B] flex items-center justify-center transition-all duration-500 group-hover:bg-[#F59E0B] group-hover:text-white group-hover:scale-110 shadow-lg shadow-orange-500/5 group-hover:shadow-orange-500/20 shrink-0">

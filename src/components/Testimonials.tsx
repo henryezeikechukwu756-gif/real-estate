@@ -30,9 +30,10 @@ export default function Testimonials() {
               key={test.id}
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
+              whileHover={{ y: -6, scale: 1.015 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: index * 0.15 }}
-              className="glass-card-light dark:glass-card-dark p-8 rounded-3xl relative flex flex-col justify-between hover:shadow-2xl hover:scale-[1.02] hover:border-[#F59E0B]/30 transition-all duration-300"
+              transition={{ duration: 0.5, delay: index * 0.1 }}
+              className="glass-card-light dark:glass-card-dark p-8 rounded-3xl relative flex flex-col justify-between hover:shadow-2xl hover:border-[#F59E0B]/30 transition-all duration-300 cursor-pointer"
             >
               {/* Quotation mark decoration */}
               <div className="absolute top-6 right-8 text-[#F59E0B]/15 dark:text-[#F59E0B]/10 group-hover:text-[#F59E0B]/35 transition-colors">

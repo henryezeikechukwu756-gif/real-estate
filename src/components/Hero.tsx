@@ -90,7 +90,7 @@ export default function Hero({ onSearch }: HeroProps) {
               className="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-white leading-[1.1] tracking-tight"
             >
               Modern Home <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-amber-400">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange via-amber-400 to-brand-orange bg-[size:200%_auto] animate-gradient-shimmer">
                 For Sale
               </span>
             </motion.h1>

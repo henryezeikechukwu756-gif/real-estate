@@ -10,6 +10,30 @@
   --color-brand-black: #111111;
   --color-brand-gray-light: #F5F5F5;
   --color-brand-gray-dark: #444444;
+
+  --animate-subtle-zoom: subtle-zoom 25s ease-in-out infinite;
+  --animate-gradient-shimmer: gradient-shimmer 6s ease infinite;
+  --animate-float: float 5s ease-in-out infinite;
+  --animate-pulse-subtle: pulse-subtle 3s ease-in-out infinite;
+  --animate-spin-slow: spin 15s linear infinite;
+
+  @keyframes subtle-zoom {
+    0%, 100% { transform: scale(1.05); }
+    50% { transform: scale(1.13); }
+  }
+  @keyframes gradient-shimmer {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+  }
+  @keyframes pulse-subtle {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.88; transform: scale(1.01); }
+  }
 }
 
 @layer utilities {
