@@ -1,6 +1,7 @@
 import { useState, useEffect, FormEvent } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Mail, Phone, MapPin, Send, CheckCircle, Clock, ShieldAlert } from 'lucide-react';
+import AnimatedButton from './AnimatedButton';
 
 interface ContactProps {
   prefilledSubject?: string;
@@ -112,7 +113,7 @@ export default function Contact({ prefilledSubject }: ContactProps) {
         {/* Title block */}
         <div className="text-center max-w-3xl mx-auto mb-20 flex flex-col gap-4">
           <span className="text-sm font-extrabold uppercase tracking-[0.2em] text-[#F59E0B]">
-            Client Concierge
+            Client Contact
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-black dark:text-white tracking-tight">
             Begin Your Acquisition
@@ -132,7 +133,7 @@ export default function Contact({ prefilledSubject }: ContactProps) {
                 Corporate Headquarters
               </h3>
               <p className="text-zinc-500 dark:text-zinc-400 text-sm font-light leading-relaxed">
-                Our primary brokerage and private viewing offices are nestled in the heart of Beverly Hills, hosting state-of-the-art structural briefings weekly.
+                Our primary brokerage and private viewing offices are nestled in the heart of Maryland, Lagos, hosting state-of-the-art structural briefings weekly.
               </p>
             </div>
 
@@ -142,11 +143,11 @@ export default function Contact({ prefilledSubject }: ContactProps) {
               {/* Company */}
               <div className="flex items-center gap-4">
                 <div className="w-11 h-11 bg-orange-500/10 rounded-xl text-[#F59E0B] flex items-center justify-center shrink-0">
-                  <span className="font-extrabold text-base">R</span>
+                  <span className="font-extrabold text-base">G</span>
                 </div>
                 <div className="flex flex-col">
                   <span className="text-xs font-bold text-zinc-400 uppercase tracking-wider">Company</span>
-                  <span className="text-base font-extrabold text-brand-black dark:text-white">Real Estate</span>
+                  <span className="text-base font-extrabold text-brand-black dark:text-white">Golden World Real Estate</span>
                 </div>
               </div>
 
@@ -157,8 +158,8 @@ export default function Contact({ prefilledSubject }: ContactProps) {
                 </div>
                 <div className="flex flex-col">
                   <span className="text-xs font-bold text-zinc-400 uppercase tracking-wider">Phone</span>
-                  <a href="tel:00123456789" className="text-base font-extrabold text-brand-black dark:text-white hover:text-[#F59E0B] transition-colors">
-                    00 123 456 789
+                  <a href="tel:08061294754" className="text-base font-extrabold text-brand-black dark:text-white hover:text-[#F59E0B] transition-colors">
+                    0806 129 4754
                   </a>
                 </div>
               </div>
@@ -170,8 +171,8 @@ export default function Contact({ prefilledSubject }: ContactProps) {
                 </div>
                 <div className="flex flex-col">
                   <span className="text-xs font-bold text-zinc-400 uppercase tracking-wider">Email</span>
-                  <a href="mailto:info@realestate.com" className="text-base font-extrabold text-brand-black dark:text-white hover:text-[#F59E0B] transition-colors">
-                    info@realestate.com
+                  <a href="mailto:info@goldenworldrealestate.com" className="text-base font-extrabold text-brand-black dark:text-white hover:text-[#F59E0B] transition-colors">
+                    info@goldenworldrealestate.com
                   </a>
                 </div>
               </div>
@@ -184,7 +185,7 @@ export default function Contact({ prefilledSubject }: ContactProps) {
                 <div className="flex flex-col">
                   <span className="text-xs font-bold text-zinc-400 uppercase tracking-wider">Address</span>
                   <span className="text-base font-extrabold text-brand-black dark:text-white">
-                    742 Evergreen Terrace, Beverly Hills, CA 90210
+                    No. 1 Salami Street, Mende, Maryland, Lagos
                   </span>
                 </div>
               </div>
@@ -195,7 +196,7 @@ export default function Contact({ prefilledSubject }: ContactProps) {
             <div className="w-full h-64 rounded-3xl overflow-hidden shadow-lg border border-zinc-100 dark:border-white/5 relative bg-zinc-100 dark:bg-zinc-900">
               <iframe
                 title="Office Location Map"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13214.390886737562!2d-118.41165439433433!3d34.068921008588534!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2bc04d6d147ab%3A0xd6c7c37982244ec4!2sBeverly%20Hills%2C%20CA!5e0!3m2!1sen!2sus!4v1719623000000!5m2!1sen!2sus"
+                src="https://maps.google.com/maps?q=No.%201%20Salami%20Street,%20Mende,%20Maryland,%20Lagos&t=&z=15&ie=UTF8&iwloc=&output=embed"
                 className="w-full h-full border-0 grayscale dark:invert dark:opacity-80"
                 allowFullScreen={false}
                 loading="lazy"
@@ -325,23 +326,24 @@ export default function Contact({ prefilledSubject }: ContactProps) {
                       </div>
                     )}
 
-                    <button
+                    <AnimatedButton
                       type="submit"
                       disabled={isSubmitting}
-                      className="w-full mt-2 bg-[#F59E0B] hover:brightness-110 text-white py-4 rounded-xl font-bold text-sm tracking-wide transition-all duration-300 shadow-lg shadow-orange-500/20 cursor-pointer flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
+                      variant="primary"
+                      className="w-full mt-2 py-4"
                     >
                       {isSubmitting ? (
                         <>
-                          <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
+                          <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin shrink-0" />
                           <span>Sending...</span>
                         </>
                       ) : (
                         <>
                           <Send size={15} />
-                          <span>Send Concierge Message</span>
+                          <span>Send Message</span>
                         </>
                       )}
-                    </button>
+                    </AnimatedButton>
                   </motion.form>
                 ) : (
                   // Elegant Animated Success Panel

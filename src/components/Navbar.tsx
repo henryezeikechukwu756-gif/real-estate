@@ -91,16 +91,16 @@ export default function Navbar({ darkMode, toggleDarkMode }: NavbarProps) {
               onClick={() => handleScrollToSection('home')}
             >
               <div className="w-10 h-10 rounded-lg bg-[#F59E0B] flex items-center justify-center text-white font-extrabold text-xl shadow-lg shadow-orange-500/20 transition-transform duration-300 group-hover:scale-105">
-                R
+                G
               </div>
               <div className="flex flex-col">
                 <span className={`font-extrabold text-lg tracking-wider select-none transition-colors duration-300 ${
                   isScrolled && !darkMode ? 'text-brand-black' : 'text-white'
                 }`}>
-                  REAL ESTATE
+                  GOLDEN WORLD REAL ESTATE
                 </span>
                 <span className="text-[10px] tracking-[0.2em] uppercase font-semibold text-brand-orange select-none">
-                  taglinehere
+                  Premium Luxury Properties
                 </span>
               </div>
             </div>

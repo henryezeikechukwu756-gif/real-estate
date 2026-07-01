@@ -25,12 +25,6 @@ export default function App() {
     return false;
   });
 
-  const [heroSearchFilters, setHeroSearchFilters] = useState<{
-    location: string;
-    type: string;
-    priceRange: string;
-  } | null>(null);
-
   const [prefilledSubject, setPrefilledSubject] = useState('');
 
   // Sync dark class on document element
@@ -80,14 +74,14 @@ export default function App() {
       {/* Main Page Layout Flow */}
       <main>
         {/* Hero Banner with Search Console */}
-        <Hero onSearch={setHeroSearchFilters} />
+        <Hero />
 
         {/* Corporate Philosophy / About */}
         <About />
 
         {/* Real Estate Property Collection */}
         <Properties 
-          heroFilters={heroSearchFilters} 
+          heroFilters={null} 
           onSelectPropertyForInquiry={handleSelectPropertyForInquiry} 
         />
 

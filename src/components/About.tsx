@@ -78,7 +78,7 @@ export default function About() {
                 "Real estate is the ultimate practical field of value creation. It is the study and discipline of applying visionary ideas to create, optimize, and add long-term physical and financial value to a space."
               </p>
               <p>
-                At <span className="font-bold text-brand-black dark:text-[#F59E0B]">Real Estate</span>, we do not simply broker transactions; we craft strategic equity pathways. We specialize in curating properties that represent the perfect synthesis of architectural brilliance and compounding asset value.
+                At <span className="font-bold text-brand-black dark:text-[#F59E0B]">Golden World Real Estate</span>, we do not simply broker transactions; we craft strategic equity pathways. We specialize in curating properties that represent the perfect synthesis of architectural brilliance and compounding asset value.
               </p>
               <p>
                 Whether securing a private penthouse overlooking central skylines or a secluded coastal manor, we apply rigorous market intelligence and meticulous structural analysis to guarantee that your home provides both deep spiritual comfort and high physical asset performance.

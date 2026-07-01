@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import { PROPERTIES } from '../data';
 import { Property } from '../types';
 import { Sparkles, MapPin, BedDouble, Bath, Square, Search, X, Calendar, Phone, Mail } from 'lucide-react';
+import AnimatedButton from './AnimatedButton';
 
 interface PropertiesProps {
   heroFilters: { location: string; type: string; priceRange: string } | null;
@@ -238,12 +239,13 @@ export default function Properties({ heroFilters, onSelectPropertyForInquiry }: 
                     </div>
  
                     {/* View Details CTA */}
-                    <button
+                    <AnimatedButton
                       onClick={() => handleOpenModal(property)}
-                      className="w-full bg-[#F59E0B]/10 hover:bg-[#F59E0B] hover:text-white text-[#F59E0B] border border-[#F59E0B]/20 py-3.5 rounded-2xl font-bold text-sm transition-all duration-300 flex items-center justify-center gap-1.5 cursor-pointer hover:shadow-lg hover:shadow-orange-500/20"
+                      variant="secondary"
+                      className="w-full py-3.5 rounded-2xl font-bold text-sm text-[#F59E0B] border border-[#F59E0B]/20 bg-[#F59E0B]/5 hover:bg-[#F59E0B]/10 hover:text-[#F59E0B] hover:border-[#F59E0B]/30 dark:bg-[#F59E0B]/5 dark:text-[#F59E0B] dark:border-[#F59E0B]/20"
                     >
                       View Property Details
-                    </button>
+                    </AnimatedButton>
                   </div>
                 </motion.div>
               ))}
@@ -252,17 +254,18 @@ export default function Properties({ heroFilters, onSelectPropertyForInquiry }: 
         ) : (
           <div className="text-center bg-white dark:bg-brand-black p-12 rounded-3xl shadow-md border border-black/5 dark:border-white/5 max-w-lg mx-auto">
             <p className="text-zinc-400 mb-4">No exclusive properties found matching your specific filters.</p>
-            <button
+            <AnimatedButton
               onClick={() => {
                 setSelectedType('All');
                 setSelectedLocation('All');
                 setSelectedPrice('All');
                 setSearchQuery('');
               }}
-              className="bg-brand-orange hover:bg-brand-orange-hover text-brand-black px-6 py-2.5 rounded-full font-bold text-xs"
+              variant="primary"
+              className="px-6 py-2.5 rounded-full text-xs"
             >
               Reset Filters
-            </button>
+            </AnimatedButton>
           </div>
         )}
 
@@ -374,23 +377,26 @@ export default function Properties({ heroFilters, onSelectPropertyForInquiry }: 
 
                   {/* Immediate Action buttons */}
                   <div className="flex flex-col gap-3">
-                    <button
+                    <AnimatedButton
                       onClick={() => handleInquireFromModal(activeModalProperty.title)}
-                      className="w-full bg-gradient-to-r from-brand-orange to-amber-500 text-brand-black py-4 rounded-xl font-bold text-sm transition-all hover:shadow-lg shadow-brand-orange/20 cursor-pointer flex items-center justify-center gap-2"
+                      variant="primary"
+                      className="w-full py-4 text-brand-black bg-gradient-to-r from-brand-orange to-amber-500 hover:brightness-110 font-bold text-sm"
+                      icon={<Mail size={16} />}
                     >
-                      <Mail size={16} />
                       Send Property Inquiry
-                    </button>
+                    </AnimatedButton>
                     
-                    <a
-                      href="https://wa.me/1234567890"
+                    <motion.a
+                      href="https://wa.me/2348061294754"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-full border border-zinc-200 dark:border-white/10 hover:border-brand-orange hover:bg-white/5 py-4 rounded-xl font-bold text-sm text-center flex items-center justify-center gap-2 transition-all"
+                      whileHover={{ scale: 1.03 }}
+                      whileTap={{ scale: 0.97 }}
+                      className="w-full border border-zinc-200 dark:border-white/10 hover:border-brand-orange hover:bg-white/5 py-4 rounded-xl font-bold text-sm text-center flex items-center justify-center gap-2 transition-all cursor-pointer"
                     >
                       <Phone size={14} />
                       WhatsApp Agent Direct
-                    </a>
+                    </motion.a>
                   </div>
                 </div>
 

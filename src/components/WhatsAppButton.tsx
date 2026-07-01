@@ -2,7 +2,7 @@ import { motion } from 'motion/react';
 import { MessageSquare } from 'lucide-react';
 
 export default function WhatsAppButton() {
-  const whatsappUrl = 'https://wa.me/1234567890?text=Hello,%20I%20am%20interested%20in%20your%20luxury%20properties.';
+  const whatsappUrl = 'https://wa.me/2348061294754?text=Hello,%20I%20am%20interested%20in%20your%20luxury%20properties.';
 
   return (
     <motion.a

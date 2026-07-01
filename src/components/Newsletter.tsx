@@ -1,6 +1,7 @@
 import { useState, FormEvent } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Mail, Check, Sparkles } from 'lucide-react';
+import AnimatedButton from './AnimatedButton';
 
 export default function Newsletter() {
   const [email, setEmail] = useState('');
@@ -99,20 +100,21 @@ export default function Newsletter() {
                         } rounded-full pl-11 pr-4 py-3.5 text-sm text-zinc-200 focus:outline-none transition-all duration-300`}
                       />
                     </div>
-                    <button
+                    <AnimatedButton
                       type="submit"
                       disabled={isSubmitting}
-                      className="bg-[#F59E0B] hover:brightness-110 text-white font-bold text-sm px-8 py-3.5 rounded-full transition-all duration-300 shadow-lg shadow-orange-500/15 hover:shadow-orange-500/25 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+                      variant="primary"
+                      className="rounded-full px-8 py-3.5 text-sm"
                     >
                       {isSubmitting ? (
                         <>
-                          <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
+                          <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin shrink-0" />
                           <span>Subscribing...</span>
                         </>
                       ) : (
                         'Subscribe'
                       )}
-                    </button>
+                    </AnimatedButton>
                   </div>
                   {error && (
                     <motion.p 

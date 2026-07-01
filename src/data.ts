@@ -170,7 +170,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     id: 'faq-1',
     question: 'How do I arrange a private, off-market property viewing?',
-    answer: 'To ensure complete privacy and security, viewings for our luxury properties are scheduled exclusively by appointment. You can initiate a booking via our Contact form, WhatsApp, or by calling our elite client concierge directly at 00 123 456 789. We require verification of intent and matching credentials for ultra-high-net-worth properties.'
+    answer: 'To ensure complete privacy and security, viewings for our luxury properties are scheduled exclusively by appointment. You can initiate a booking via our Contact form, WhatsApp, or by calling our client support team directly at 0806 129 4754. We require verification of intent and matching credentials for ultra-high-net-worth properties.'
   },
   {
     id: 'faq-2',

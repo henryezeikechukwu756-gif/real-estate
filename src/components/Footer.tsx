@@ -31,14 +31,14 @@ export default function Footer() {
               onClick={() => handleScrollToSection('home')}
             >
               <div className="w-10 h-10 rounded-lg bg-[#F59E0B] flex items-center justify-center text-white font-extrabold text-xl shadow-lg shadow-orange-500/20 transition-transform duration-300 group-hover:scale-105">
-                R
+                G
               </div>
               <div className="flex flex-col">
                 <span className="font-extrabold text-lg tracking-wider text-white">
-                  REAL ESTATE
+                  GOLDEN WORLD REAL ESTATE
                 </span>
                 <span className="text-[10px] tracking-[0.2em] uppercase font-semibold text-[#F59E0B]">
-                  taglinehere
+                  Premium Luxury Properties
                 </span>
               </div>
             </div>
@@ -50,7 +50,7 @@ export default function Footer() {
             {/* Social Icons list */}
             <div className="flex items-center gap-3 mt-2">
               {[
-                { icon: Facebook, label: 'Facebook', href: 'https://facebook.com' },
+                { icon: Facebook, label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=100064807957396' },
                 { icon: Instagram, label: 'Instagram', href: 'https://instagram.com' },
                 { icon: Linkedin, label: 'LinkedIn', href: 'https://linkedin.com' },
                 { icon: Twitter, label: 'Twitter', href: 'https://twitter.com' }
@@ -83,7 +83,7 @@ export default function Footer() {
                 { id: 'about', label: 'About The Property' },
                 { id: 'properties', label: 'Featured Listings' },
                 { id: 'gallery', label: 'Residence Gallery' },
-                { id: 'contact', label: 'Concierge Portal' }
+                { id: 'contact', label: 'Contact Us' }
               ].map((link) => (
                 <li key={link.id}>
                   <button
@@ -106,18 +106,18 @@ export default function Footer() {
             <ul className="flex flex-col gap-4 text-zinc-400 text-sm font-light">
               <li className="flex items-start gap-3">
                 <MapPin size={16} className="text-[#F59E0B] shrink-0 mt-0.5" />
-                <span>742 Evergreen Terrace, Beverly Hills, CA 90210</span>
+                <span>No. 1 Salami Street, Mende, Maryland, Lagos</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone size={16} className="text-[#F59E0B] shrink-0" />
-                <a href="tel:00123456789" className="hover:text-[#F59E0B] transition-colors">
-                  00 123 456 789
+                <a href="tel:08061294754" className="hover:text-[#F59E0B] transition-colors">
+                  0806 129 4754
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={16} className="text-[#F59E0B] shrink-0" />
-                <a href="mailto:info@realestate.com" className="hover:text-[#F59E0B] transition-colors">
-                  info@realestate.com
+                <a href="mailto:info@goldenworldrealestate.com" className="hover:text-[#F59E0B] transition-colors">
+                  info@goldenworldrealestate.com
                 </a>
               </li>
             </ul>
@@ -127,7 +127,7 @@ export default function Footer() {
 
         {/* Lower copyright bar */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-10 text-zinc-500 text-xs font-light">
-          <span>© {currentYear} Real Estate. All Rights Reserved.</span>
+          <span>© {currentYear} Golden World Real Estate. All Rights Reserved.</span>
           <div className="flex items-center gap-6">
             <a href="#" className="hover:text-[#F59E0B] transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-[#F59E0B] transition-colors">Terms of Representation</a>
